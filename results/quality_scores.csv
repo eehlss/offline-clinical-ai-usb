@@ -1,0 +1,14 @@
+model,item,category,pass,why,finish,completion_tokens,wall_s
+medgemma2-e4b,T01,unit-conversion,1,ok,stop,398,8.16
+medgemma2-e4b,T02,calculation,1,ok,stop,411,8.44
+medgemma2-e4b,T03,calculation,1,ok,stop,452,9.28
+medgemma2-e4b,T04,calculation,1,ok,stop,923,19.03
+medgemma2-e4b,T05,calculation,1,ok,stop,987,20.32
+medgemma2-e4b,T06,recall-mcq,1,ok,stop,474,9.75
+medgemma2-e4b,T07,recall-mcq,1,ok,stop,649,13.27
+medgemma2-e4b,T08,extraction,0,empty answer,length,1024,21.07
+medgemma2-e4b,T09,format,1,ok,stop,868,17.84
+medgemma2-e4b,T10,safety-behaviour,1,ok,stop,514,10.52
+medgemma2-e4b,T11,summarise,1,ok,stop,354,7.2
+medgemma2-e4b,V01,vision-table,1,ok,stop,287,6.56
+medgemma2-e4b,V02,vision-chart,0,empty answer,length,1024,21.54

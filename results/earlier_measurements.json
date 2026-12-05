@@ -1,0 +1,36 @@
+{
+ "source": "server logs written when the MedGemma 2 files were first added to the kit (2026-12-04); llama-server timings, one conversation each",
+ "e4b": {
+  "first_load_seconds": 33.4,
+  "prompt_tokens": 101,
+  "prompt_tok_s": 32.2,
+  "gen_tokens": 177,
+  "gen_tok_s": 52.7,
+  "note": "load time includes the CPU vision encoder; cache state unknown"
+ },
+ "26b": {
+  "first_load_seconds": 503,
+  "runs": [
+   {
+    "prompt_tokens": 88,
+    "prompt_tok_s": 73.5,
+    "gen_tokens": 551,
+    "gen_tok_s": 47.7
+   },
+   {
+    "prompt_tokens": 52,
+    "prompt_tok_s": 302.3,
+    "gen_tokens": 440,
+    "gen_tok_s": 46.2
+   },
+   {
+    "prompt_tokens": 94,
+    "prompt_tok_s": 48.1,
+    "gen_tokens": 200,
+    "gen_tok_s": 46.9
+   }
+  ],
+  "vision_note": "an image request with max_tokens=200 returned empty content (not diagnosed at the time; see the re-test notes)"
+ },
+ "launcher_flags": "-c 16384 -ngl 99 --jinja --temp 1.0 --top-p 0.95 --top-k 64, vision encoder on CPU (--no-mmproj-offload)"
+}

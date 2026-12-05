@@ -1,0 +1,14 @@
+Code: MIT (see LICENSE).
+Results, charts and prose (results/, charts/, docs/, blog/, README.md): CC BY 4.0 -
+please credit "Dr. Emeka Patrick Chukwuka, ALAFIAAI".
+
+Third-party models and software keep their own licenses and terms, which apply separately:
+- MedGemma / Gemma-family weights: Health AI Developer Foundations terms
+  (https://developers.google.com/health-ai-developer-foundations/terms) and the Gemma terms of use.
+- Other models named here (Qwen, Nemotron, LFM, ...) have their own licenses; read them before use.
+- llama.cpp: MIT.
+NO MODEL WEIGHTS ARE REDISTRIBUTED IN THIS REPOSITORY. You download them yourself from their official sources.
+
+All prompts and test items in this repository are synthetic. No real personal, patient or clinical
+data was used. MedGemma and every other model here is for research and teaching only, never for
+clinical use, and its outputs must be independently verified.

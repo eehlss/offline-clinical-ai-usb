@@ -1,0 +1,10 @@
+model,file_size_gib,backend,pp512_tok_s,pp512_sd,tg128_tok_s,tg128_sd,peak_gpu_gib,peak_private_gib,cold_first_load_s
+MedGemma 2 E4B,5.26,Vulkan,2255.4,18.4,54.14,0.2,4.35,6.71,167.5
+MedGemma 4B (v1),2.32,Vulkan,1843.0,7.3,72.65,0.33,3.55,3.22,74.0
+MedGemma 1.5 4B,2.32,Vulkan,1841.8,16.5,72.59,0.51,3.55,3.22,74.2
+Gemma-4 E4B-it (general),4.64,Vulkan,2226.5,27.2,58.85,0.27,5.73,5.81,142.8
+Nemotron-3.5 Bolt E4B,5.76,Vulkan,2233.2,18.5,55.59,0.23,4.37,7.34,184.8
+Qwen3.5 9B,5.29,Vulkan,936.6,7.5,37.02,0.48,6.01,6.33,164.8
+LFM3 1.7B,1.02,Vulkan,2875.4,1039.6,157.8,1.39,1.61,1.68,34.9
+Gemma-4 26B-A4B-it (general),15.78,Vulkan,1389.0,5.5,50.24,0.19,17.36,17.52,480.3
+MedGemma 2 26B-A4B,16.34,Vulkan,1339.9,33.4,51.33,0.28,17.75,17.9,498.3
